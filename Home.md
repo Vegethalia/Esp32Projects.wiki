@@ -42,3 +42,32 @@ Hard resetting via RTS pin...
 ```
 ### Upload data to SPIFFS partition
 See [official info](https://docs.platformio.org/en/latest/platforms/espressif32.html#partition-tables)
+1. Create a /data folder in the project root (same level as /src) and put there all files that you want to be uploaded to SPIFFS partition
+2. From a pio terminal run `pio run -t uploadfs`. 
+The whole partition will be created with the contents of the /data folder and will be uploaded into the ESP32
+```
+Building SPIFFS image from 'data' directory to .pio\build\az-delivery-devkit-v4\spiffs.bin
+/myfile.txt
+Looking for upload port...
+Auto-detected: COM5
+Uploading .pio\build\az-delivery-devkit-v4\spiffs.bin
+esptool.py v2.6
+Serial port COM5
+Connecting........_____.....__
+Chip is ESP32D0WDQ6 (revision 1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+MAC: 24:62:ab:c9:88:94
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Auto-detected Flash size: 4MB
+Compressed 2031616 bytes to 3814...
+
+Writing at 0x00210000... (100 %)
+Wrote 2031616 bytes (3814 compressed) at 0x00210000 in 0.2 seconds (effective 91308.5 kbit/s)...
+Hash of data verified.
+```
+
