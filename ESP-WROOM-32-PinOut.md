@@ -1,0 +1,1 @@
+![](https://docs.platformio.org/en/latest/_images/espressif32_debug_pinout.jpg)
