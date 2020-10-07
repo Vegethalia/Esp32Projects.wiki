@@ -1,5 +1,4 @@
 # Welcome to the Esp32Projects wiki!
-## ESP32 tricks
 ### Official info from espressif32
 https://docs.platformio.org/en/latest/platforms/espressif32.html
 1. [CPU & Flash frecuency](https://docs.platformio.org/en/latest/platforms/espressif32.html#cpu-frequency)
