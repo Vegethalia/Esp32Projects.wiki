@@ -1,5 +1,12 @@
 # Welcome to the Esp32Projects wiki!
 ## ESP32 tricks
+### Official info from espressif32
+https://docs.platformio.org/en/latest/platforms/espressif32.html
+1. [CPU & Flash frecuency](https://docs.platformio.org/en/latest/platforms/espressif32.html#cpu-frequency)
+2. [Enable PSRAM](https://docs.platformio.org/en/latest/platforms/espressif32.html#external-ram-psram)
+3. [Set the DEBUG level](https://docs.platformio.org/en/latest/platforms/espressif32.html#debug-level)
+4. [Embed binary data into executable](https://docs.platformio.org/en/latest/platforms/espressif32.html#embedding-binary-data)
+5. [OTA update](https://docs.platformio.org/en/latest/platforms/espressif32.html#over-the-air-ota-update)
 ### Partition table
 The ESP by default only allows programs (sketchs) with a size lesser than 1.3mb. This is because the 4MB of data are partitioned roughly like:
 ![ESP32 default partitions](https://github.com/Vegethalia/Esp32Projects/blob/master/images/wiki/partitions.jpg)
